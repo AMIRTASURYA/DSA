@@ -2,6 +2,11 @@
 // Write and run Java online using this editor.
 
 // for range 0 to 9 values only
+
+//Time and space
+
+//Time: O(N + 9)= O(N)
+//Space: O(N)
 import java.util.*;
 class Main {
     public static void main(String[] args) {
