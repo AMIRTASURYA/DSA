@@ -6,7 +6,7 @@
 //Time and space
 
 //Time: O(N + 9)= O(N)
-//Space: O(N)
+//Space: O(1)
 import java.util.*;
 class Main {
     public static void main(String[] args) {
